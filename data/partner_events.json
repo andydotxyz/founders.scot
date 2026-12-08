@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "scotlandis": [
     {
       "title": "Inside Claus \u0026 Co: How Santa runs Christmas on Microsoft 365",
@@ -25,13 +25,6 @@
   ],
   "bayes": [
     {
-      "title": "The 10th David Finney Lecture",
-      "url": "https://www.hub.bayes.ed.ac.uk/events#UPCOMING-EVENTS",
-      "date": "7 Dec 2026",
-      "datetime": "2026-12-07",
-      "detail": "Room 425 Anatomy Lecture Theatre - Doorway 3, Medical School, Teviot (5 mins walk from the Bayes Centre)."
-    },
-    {
       "title": "People's Emergency Briefing",
       "url": "https://www.hub.bayes.ed.ac.uk/events#UPCOMING-EVENTS",
       "date": "8 Dec 2026",
@@ -44,6 +37,13 @@
       "date": "9 Dec 2026",
       "datetime": "2026-12-09",
       "detail": "Bayes Atrium"
+    },
+    {
+      "title": "Pilot-UKAIFA Training Event - Ethical Issues for AI Solutions",
+      "url": "https://www.hub.bayes.ed.ac.uk/events#UPCOMING-EVENTS",
+      "date": "9 Dec 2026",
+      "datetime": "2026-12-09",
+      "detail": "Edinburgh Futures Institute (EFI) 1.60, Lauriston Place, Edinburgh, EH3 9EF"
     }
   ]
 }
